@@ -1,0 +1,96 @@
+# =========================================
+# Python
+# =========================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+*.egg
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# =========================================
+# Environnement virtuel
+# =========================================
+venv/
+env/
+ENV/
+.venv/
+
+# =========================================
+# Variables d'environnement & secrets
+# =========================================
+.env
+.env.local
+.env.*.local
+*.key
+secrets/
+
+# =========================================
+# Base vectorielle ChromaDB (régénérable)
+# =========================================
+chroma_db/
+*.sqlite3
+*.duckdb
+
+# =========================================
+# Données brutes (souvent volumineuses)
+# =========================================
+# Garde le dossier mais ignore les PDFs lourds si besoin
+# data/raw/*.pdf
+data/processed/
+
+# =========================================
+# Résultats d'évaluation (régénérables)
+# =========================================
+results/*.json
+results/*.csv
+results/*.png
+!results/.gitkeep
+
+# =========================================
+# Modèles téléchargés (Ollama gère son propre cache)
+# =========================================
+models/
+*.bin
+*.gguf
+
+# =========================================
+# Logs
+# =========================================
+*.log
+logs/
+
+# =========================================
+# IDE / Éditeurs
+# =========================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# =========================================
+# Jupyter
+# =========================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# =========================================
+# Couverture & tests
+# =========================================
+.coverage
+htmlcov/
+.tox/
+
+# =========================================
+# Build / Distribution
+# =========================================
+build/
+dist/
+*.whl

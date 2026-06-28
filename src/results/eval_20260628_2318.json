@@ -1,0 +1,199 @@
+[
+  {
+    "id": 1,
+    "type": "simple",
+    "question": "Quels sont les principaux monuments à visiter à Casablanca ?",
+    "answer": "Selon les documents fournis, les principaux monuments à visiter à Casablanca sont :\n\n1. La mosquée Hassan II : considérée comme la troisième plus grande au monde et une fierté nationale.\n2. Le palais : mentionné dans le guide Evaneos.pdf, mais sans détails supplémentaires.\n3. Les médersas : également mentionnées dans le guide Evaneos.pdf, mais sans détails supplémentaires.\n4. Les musées : mentionnés dans le guide Evaneos.pdf, mais sans détails supplémentaires.\n5. Les souks : mentionnés dans le guide Evaneos.pdf, mais sans détails supplémentaires.\n\nIl est également mentionné que la médina est la partie la plus ancienne de la ville et qu'elle se démarque par son architecture arabo-musulmane et coloniale.\n\nEnfin, il est mentionné que la mosquée Hassan II est dotée d'une splendide esplanade et d'un long bras de marbre et de zellige émeraude qui s'élève sur 210 mètres dans le ciel.\n\nIl n'y a pas d'autres informations précises sur les principaux monuments à visiter à Casablanca, mais ces mentions donnent une idée générale des lieux à visiter.",
+    "n_docs": 4,
+    "sources": [
+      "guide_maroc_evaneos.pdf",
+      "Casablanca_FR.pdf",
+      "Brochure_Maroc.pdf"
+    ],
+    "rewrites": 2,
+    "regenerations": 1,
+    "duration_sec": 70.87,
+    "status": "success"
+  },
+  {
+    "id": 2,
+    "type": "simple",
+    "question": "Qu'est-ce que la Mosquée Hassan II et pourquoi est-elle célèbre ?",
+    "answer": "La Mosquée Hassan II est une mosquée religieuse située à Casablanca, au Maroc. Elle est considérée comme l'une des plus grandes mosquées du monde après celle de la Mecque et de Médine.\n\nSelon les documents fournis, la Mosquée Hassan II est célèbre pour plusieurs raisons :\n\n* Elle est le chef-d'œuvre architectural du Maroc, construit en partie sur l'eau par Feu Sa Majesté le Roi Hassan II.\n* Elle abrite une salle de prières rectangulaire d'une symétrie parfaite, soutenue par 618 piliers, et une toiture recouverte de tuiles vert émeraude qui peut accueillir 20 000 fidèles à l'intérieur et 80 000 sur l'esplanade.\n* Elle détient le secret du minaret le plus haut du monde, situé face à l'Atlantique.\n* Elle est un symbole de la richesse culturelle et architecturale marocaine, avec des fresques et zelliges aux motifs géométriques, bois peint et sculpté, stucs aux dessins inextricables, arabesques aux motifs dessinés ou calligraphiés.\n* Elle est également un lieu de rencontre et de balade dominicale, où l'on peut découvrir l'Art Déco casablancais en toute splendeur.\n\nEn résumé, la Mosquée Hassan II est célèbre pour son architecture impressionnante, sa richesse culturelle et son importance religieuse, qui la rendent un symbole de la beauté et de la diversité du Maroc.",
+    "n_docs": 4,
+    "sources": [
+      "Casablanca_FR.pdf",
+      "Brochure_Maroc.pdf"
+    ],
+    "rewrites": 2,
+    "regenerations": 1,
+    "duration_sec": 62.49,
+    "status": "success"
+  },
+  {
+    "id": 3,
+    "type": "simple",
+    "question": "Quel est le rôle économique de Casablanca au Maroc ?",
+    "answer": "Selon les documents fournis, Casablanca joue un rôle économique important au Maroc. Voici quelques informations qui en témoignent :\n\n* 60% des entreprises industrielles et commerciales du Maroc sont présentes à Casablanca (Source : Brochure_Maroc.pdf, page 13)\n* La majorité des banques marocaines ont leur siège à Casablanca (Source : Brochure_Maroc.pdf, page 13)\n* Le nouvel et ultramoderne aéroport Mohammed V est un hub d'envergure, attirant de nombreuses entreprises et accueillant séminaires et congrès tout au long de l'année (Source : Casablanca_FR.pdf, page 4)\n\nCes informations suggèrent que Casablanca est un centre d'affaires majeur au Maroc, abritant une grande partie des entreprises industrielles et commerciales du pays, ainsi que la majorité des banques. Le port aéroportuaire international de Casablanca joue également un rôle important dans l'attraction des entreprises et des investissements étrangers.\n\nIl convient de noter que ces informations ne fournissent pas de données quantitatives sur le rôle économique de Casablanca, mais elles donnent une idée générale de son importance au sein du pays.",
+    "n_docs": 4,
+    "sources": [
+      "guide_maroc_evaneos.pdf",
+      "Casablanca_FR.pdf",
+      "Avis_tourisme.pdf",
+      "Brochure_Maroc.pdf"
+    ],
+    "rewrites": 2,
+    "regenerations": 1,
+    "duration_sec": 78.28,
+    "status": "success"
+  },
+  {
+    "id": 4,
+    "type": "simple",
+    "question": "Quelles sont les attractions touristiques de la corniche de Casablanca ?",
+    "answer": "Je suis désolé, mais je n'ai pas trouvé d'information sur les attractions touristiques de la corniche de Casablanca dans les documents fournis. Les documents se concentrent principalement sur les quartiers historiques et modernes de la ville, ainsi que sur les activités et sites touristiques situés à proximité de la cité, mais pas spécifiquement sur la corniche.\n\nSi vous cherchez des informations sur les attractions touristiques de la corniche de Casablanca, je vous recommande de consulter d'autres sources ou de demander plus d'informations pour obtenir des réponses précises.",
+    "n_docs": 4,
+    "sources": [
+      "Casablanca_FR.pdf"
+    ],
+    "rewrites": 2,
+    "regenerations": 1,
+    "duration_sec": 62.14,
+    "status": "success"
+  },
+  {
+    "id": 5,
+    "type": "simple",
+    "question": "Qu'est-ce que la place Jemaa el-Fna à Marrakech ?",
+    "answer": "La place Jemaa el-Fna est une place centrale située dans la médina de Marrakech, qui est considérée comme l'un des endroits les plus emblématiques et les plus visités de la ville. \n\nSelon le guide Evaneos (page 42), la place Jemaa el-Fna est un lieu incontournable à Marrakech, où vous pourrez flâner et découvrir les endroits enchanteurs qui peupleront vos souvenirs.\n\nLa place est également mentionnée dans la brochure du Maroc (page 29) comme étant une des attractions majeures de Marrakech.",
+    "n_docs": 4,
+    "sources": [
+      "guide_maroc_evaneos.pdf",
+      "Brochure_Maroc.pdf"
+    ],
+    "rewrites": 2,
+    "regenerations": 1,
+    "duration_sec": 63.99,
+    "status": "success"
+  },
+  {
+    "id": 6,
+    "type": "simple",
+    "question": "Quels sont les souks célèbres de Marrakech ?",
+    "answer": "Selon le guide \"guide_maroc_evaneos.pdf\", page 42, les souks célèbres de Marrakech sont :\n\n* Souk El Bali\n* Souk El Jedid\n\nCes deux souks sont mentionnés comme étant des lieux à visiter pour découvrir l'artisanat et la culture marocaine.",
+    "n_docs": 4,
+    "sources": [
+      "guide_maroc_evaneos.pdf",
+      "Brochure_Maroc.pdf"
+    ],
+    "rewrites": 2,
+    "regenerations": 1,
+    "duration_sec": 50.98,
+    "status": "success"
+  },
+  {
+    "id": 7,
+    "type": "simple",
+    "question": "Que peut-on visiter dans la médina de Marrakech ?",
+    "answer": "Selon le guide \"guide_maroc_evaneos.pdf\", page 42, on peut visiter les souks El Bali et El Jedid, ainsi que les médersas et les mosquées, notamment la place Jemâa El Fna. Il est également recommandé de déjeuner dans un ancien palais.\n\nEn outre, le guide précise qu'une journée supplémentaire peut être consacrée à une excursion sur le site antique de Volubilis et à l'exploration de la médina de Meknès (mais pas de Marrakech).\n\nIl n'y a pas d'informations spécifiques sur les activités ou les sites à visiter dans la médina de Marrakech, mais on peut faire des flâneries dans les souks et visiter les lieux religieux.",
+    "n_docs": 4,
+    "sources": [
+      "guide_maroc_evaneos.pdf",
+      "Avis_tourisme.pdf"
+    ],
+    "rewrites": 2,
+    "regenerations": 1,
+    "duration_sec": 75.06,
+    "status": "success"
+  },
+  {
+    "id": 8,
+    "type": "simple",
+    "question": "Quels sont les jardins emblématiques de Marrakech ?",
+    "answer": "Selon la brochure \"Maroc\" (page 29), les jardins emblématiques de Marrakech sont :\n\n* Le jardin Majorelle\n* Le parc Arsat Moulay Abdessalam\n* Les jardins du Palais Bahia\n* Les vergers de la Ménara et de l'Agdal\n\nCes jardins sont décrits comme des lieux de quiétude, de détente et de ravissement.",
+    "n_docs": 4,
+    "sources": [
+      "guide_maroc_evaneos.pdf",
+      "Brochure_Maroc.pdf"
+    ],
+    "rewrites": 2,
+    "regenerations": 1,
+    "duration_sec": 87.89,
+    "status": "success"
+  },
+  {
+    "id": 9,
+    "type": "simple",
+    "question": "Pourquoi Marrakech est-elle surnommée la ville rouge ?",
+    "answer": "Je suis désolé, mais je n'ai pas trouvé d'information dans les documents fournis qui explique pourquoi Marrakech est surnommée la \"ville rouge\". Les documents mentionnent Marrakech comme une ville avec une \"palpitante magie opère divinement\" et des souks pittoresques à l'agitation fébrile, mais pas de raison spécifique pour son surnom de \"ville rouge\".\n\nJe n'ai pas trouvé d'information sur le sujet dans les autres documents fournis non plus. Il est possible que Marrakech soit surnommée la \"ville rouge\" en raison d'autres raisons qui ne sont pas mentionnées ici, ou qu'il s'agisse d'un surnom local ou populaire qui n'est pas explicitement mentionné dans les documents.\n\nSi vous avez besoin de plus d'informations, je vous recommande de consulter des sources supplémentaires ou de demander à un expert en tourisme marocain.",
+    "n_docs": 4,
+    "sources": [
+      "guide_maroc_evaneos.pdf",
+      "Brochure_Maroc.pdf"
+    ],
+    "rewrites": 2,
+    "regenerations": 1,
+    "duration_sec": 100.19,
+    "status": "success"
+  },
+  {
+    "id": 10,
+    "type": "simple",
+    "question": "Quelles sont les principales activités touristiques dans le désert du Sahara marocain ?",
+    "answer": "Selon les documents fournis, les principales activités touristiques dans le désert du Sahara marocain sont :\n\n1. Trekking et randonnées : Les marcheurs peuvent choisir entre des balades dans les forêts de chênes, des chemins escarpés des sommets de l'Atlas ou des trekkings sportifs dans le désert.\n2. Randonnées : Les amateurs de randonnée trouveront leur bonheur dans le désert marocain.\n3. Escalade et spéléologie : La montagne au Maroc offre une panoplie d'activités telles que l'escalade et la spéléologie.\n4. Chasse et pêche : Les amateurs de chasse trouveront également leur bonheur dans le désert marocain.\n5. Canyoning : Le désert marocain offre également des activités de canyoning.\n\nIl est important de noter que ces activités sont proposées par les agences spécialisées dans le \"baroud\" (les ergs et les barkhanes) et offrent des expériences uniques et spécifiques au désert du Sahara marocain.",
+    "n_docs": 4,
+    "sources": [
+      "guide_maroc_evaneos.pdf",
+      "Sahara.pdf",
+      "Brochure_Maroc.pdf"
+    ],
+    "rewrites": 2,
+    "regenerations": 1,
+    "duration_sec": 81.64,
+    "status": "success"
+  },
+  {
+    "id": 11,
+    "type": "simple",
+    "question": "Qu'est-ce que les dunes de Merzouga ?",
+    "answer": "Selon la brochure \"Brochure_Maroc.pdf\", page 35, les dunes de Merzouga sont un lieu qui offre des activités telles que des randonnées à pied, en VTT ou à dos de dromadaire, ainsi qu'une expérience de détente et de bien-être. Les locaux proposent des auberges et des tentes berbères pour une nuit sous les étoiles.\n\nEn outre, selon le guide \"guide_maroc_evaneos.pdf\", page 57, la géographie du Maroc est caractérisée par des paysages contrastés, allant de la palmeraie de Marrakech au pied des pistes de ski de l'Oukaimeden. Les dunes de Merzouga sont mentionnées comme faisant partie de ces paysages contrastés.\n\nEnfin, selon la brochure \"Brochure_Maroc.pdf\", page 44, les dunes de Merzouga sont décrites comme étant des sites uniques qui offrent des parcours de randonnée dans une nature luxuriante ou au cœur de sites ancestraux.",
+    "n_docs": 4,
+    "sources": [
+      "guide_maroc_evaneos.pdf",
+      "Brochure_Maroc.pdf"
+    ],
+    "rewrites": 2,
+    "regenerations": 1,
+    "duration_sec": 81.66,
+    "status": "success"
+  },
+  {
+    "id": 12,
+    "type": "simple",
+    "question": "Quelle est la meilleure période pour visiter le désert marocain ?",
+    "answer": "D'après les documents fournis, il n'y a pas d'information spécifique sur la meilleure période pour visiter le désert marocain. Cependant, on peut déduire quelques informations :\n\n* Le guide_maroc_evaneos.pdf mentionne que le printemps est une saison idéale pour parcourir les régions intérieures et du grand sud, mais il ne précise pas si cela s'applique également au désert.\n* La Sahara.pdf souligne l'impossibilité théorique de la mise en tourisme d'un lieu saharien sans destruction immédiate de son environnement, ce qui suggère que le désert est un lieu sensible et nécessite une gestion touristique très soignée.\n\nIl n'y a pas d'information spécifique sur les périodes idéales pour visiter le désert marocain. Il est possible que les pratiques touristiques dans le désert soient limitées ou réglementées, ce qui pourrait rendre difficile la planification d'un séjour dans cette région.\n\nIl est recommandé de consulter des experts locaux ou des organisations spécialisées pour obtenir des informations plus précises sur la meilleure période pour visiter le désert marocain.",
+    "n_docs": 4,
+    "sources": [
+      "guide_maroc_evaneos.pdf",
+      "Sahara.pdf"
+    ],
+    "rewrites": 2,
+    "regenerations": 1,
+    "duration_sec": 87.42,
+    "status": "success"
+  },
+  {
+    "id": 13,
+    "type": "simple",
+    "question": "Quels sont les villages ou villes typiques aux portes du Sahara marocain ?",
+    "answer": "Selon le guide \"guide_maroc_evaneos.pdf\", page 57, les villages et villes typiques aux portes du Sahara marocain sont :\n\n* Kasbahs\n* Oasis dans le désert marocain\n* Kasbahs et palmeraies... (c'est-à-dire que ces lieux sont mentionnés comme étant des incontournables du Maroc, mais sans spécifier exactement lesquels)\n\nCependant, il est possible de faire une supposition basée sur le contexte. Les kasbahs et oasis sont souvent associés à la région du Sud marocain, qui est située aux portes du Sahara. Il est donc probable que ces lieux soient mentionnés comme étant typiques des villages ou villes du Sud marocain.\n\nIl convient de noter que le guide ne fournit pas d'informations plus précises sur les villages ou villes spécifiques qui sont aux portes du Sahara marocain.",
+    "n_docs": 4,
+    "sources": [
+      "guide_maroc_evaneos.pdf"
+    ],
+    "rewrites": 2,
+    "regenerations": 1,
+    "duration_sec": 88.64,
+    "status": "success"
+  }
+]
